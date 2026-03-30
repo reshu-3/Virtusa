@@ -1,0 +1,31 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-dotenv==1.0.1
+requests==2.31.0
+python-multipart==0.0.9
+# ─── Core Framework ─────────────────────────────────────────
+fastapi==0.111.0
+uvicorn==0.29.0
+pydantic==2.12.5
+python-dotenv==1.0.1
+python-multipart==0.0.9
+
+# ─── HTTP Client (OpenRouter API) ───────────────────────────
+httpx==0.28.1
+
+# ─── Database ───────────────────────────────────────────────
+# sqlite3 is built-in to Python, no extra package needed
+
+# ─── Document Processing & OCR ──────────────────────────────
+easyocr==1.7.2
+PyMuPDF==1.27.2.2
+python-docx==1.2.0
+pillow==12.1.1
+
+# ─── ML / OCR Dependencies ─────────────────────────────────
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.4.4
+opencv-python-headless==4.13.0.92
+scikit-image==0.26.0
+scipy==1.17.1

@@ -1,0 +1,86 @@
+CITY GENERAL HOSPITAL
+Department of Cardiology
+123 Medical Center Drive, Suite 400
+Phone: (555) 234-5678 | Fax: (555) 234-5679
+
+================================================================================
+                            DISCHARGE SUMMARY
+================================================================================
+
+Patient Name:    Maria Lopez
+Date of Birth:   03/15/1962
+MRN:             4478201
+Admission Date:  01/10/2025
+Discharge Date:  01/14/2025
+Attending:       Dr. James Wilson, MD, FACC
+
+--------------------------------------------------------------------------------
+CHIEF COMPLAINT:
+Chest pain and shortness of breath
+
+HISTORY OF PRESENT ILLNESS:
+62-year-old female presented to the emergency department with acute onset 
+substernal chest pain radiating to the left arm, associated with diaphoresis 
+and dyspnea lasting approximately 45 minutes. Pain rated 8/10 and unrelieved 
+by nitroglycerin sublingual. ECG performed in the ED showed ST segment 
+elevation in leads II, III, and aVF consistent with acute inferior ST-elevation 
+myocardial infarction (STEMI). Initial troponin I was markedly elevated at 
+4.2 ng/mL (normal < 0.04 ng/mL). Patient was immediately started on heparin 
+drip, dual antiplatelet therapy and taken for emergent cardiac catheterization.
+
+PAST MEDICAL HISTORY:
+- Type 2 diabetes mellitus (HbA1c 7.8%)
+- Essential hypertension
+- Hyperlipidemia
+- Obesity (BMI 32)
+- Former smoker (quit 5 years ago, 20 pack-year history)
+
+HOSPITAL COURSE:
+Patient underwent emergent cardiac catheterization which revealed 95% occlusion 
+of the right coronary artery (RCA) with TIMI 0 flow. Successful percutaneous 
+coronary intervention (PCI) was performed with placement of a 3.5 x 18mm 
+drug-eluting stent (Xience Sierra) with restoration of TIMI 3 flow. No other 
+significant coronary artery disease was noted. Left anterior descending (LAD) 
+and left circumflex (LCx) arteries were widely patent.
+
+Post-procedure course was complicated by a brief episode of paroxysmal atrial 
+fibrillation on hospital day 2, which was rate-controlled with IV amiodarone 
+and spontaneously converted to normal sinus rhythm within 6 hours. 
+Echocardiogram performed on day 3 showed ejection fraction of 45% with 
+inferior wall hypokinesis, consistent with the territory of infarction. 
+No significant valvular abnormalities were noted.
+
+Blood glucose levels were managed with sliding scale insulin during 
+hospitalization. HbA1c of 7.8% was noted, and endocrinology was consulted 
+for optimization of diabetic management.
+
+Patient was ambulated on day 3 without difficulty and tolerated a cardiac 
+diet. Cardiac rehabilitation referral was initiated.
+
+DISCHARGE DIAGNOSES:
+1. Acute inferior ST-elevation myocardial infarction (STEMI), status post 
+   successful PCI with drug-eluting stent to RCA
+2. Paroxysmal atrial fibrillation (resolved)
+3. Type 2 diabetes mellitus, uncontrolled
+4. Essential hypertension
+5. Hyperlipidemia
+
+DISCHARGE MEDICATIONS:
+1. Aspirin 81 mg PO daily (indefinitely)
+2. Clopidogrel (Plavix) 75 mg PO daily (minimum 12 months)
+3. Metoprolol succinate 50 mg PO BID
+4. Lisinopril 10 mg PO daily
+5. Atorvastatin 80 mg PO at bedtime
+6. Metformin 1000 mg PO BID
+7. Nitroglycerin 0.4 mg SL PRN chest pain
+
+FOLLOW-UP:
+- Cardiology clinic in 2 weeks
+- Primary care in 1 week
+- Cardiac rehabilitation to begin in 2 weeks
+- Repeat echocardiogram in 3 months
+
+________________________________________________________________________________
+Electronically signed by: Dr. James Wilson, MD, FACC
+Date: 01/14/2025
+Page 1 of 1                                                     CONFIDENTIAL
